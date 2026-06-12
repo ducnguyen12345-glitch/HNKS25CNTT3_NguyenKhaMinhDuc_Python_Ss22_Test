@@ -13,7 +13,7 @@ def get_discount_rate(tier: str, quantity: int) -> float:
 
     logger.debug(f"Đang tính toán chiết khấu cho hạng {tier} với số lượng {quantity}")
 # Vì chứa dòng level=logging.INFO, # CHÚ Ý: Mức độ log hiện tại của hệ thống
-# Ngay từ đầu đã thiết lập mức INFO > DEBUG => Nên chỉ hiển thị các mức độ trên INFO(WARNING>ERROR>CRITICAL)
+# Ngay từ đầu đã thiết lập mức INFO > DEBUG => Nên chỉ hiển thị các mức độ trên INFO(WARNING<ERROR<CRITICAL)
 
     if quantity <= 0:
         raise ValueError("Quantity must be positive")
